@@ -1,0 +1,7 @@
+{
+  "title": "FPL Dugout: planning for rank, not just points",
+  "date": "2026-12-29",
+  "summary": "I built a self-hosted Fantasy Premier League assistant that projects points, plans transfers and chips, and estimates what each move could do to my overall rank.",
+  "link": "https://github.com/mihir13/fpl-tool",
+  "body": "FPL Dugout runs on my own machine or home server. It loads my squad, projects every player's points for the next several gameweeks, and gives me a deadline checklist covering injuries, transfers, captaincy, chips and price changes.\n\nThe part I care about most is that it plans for final overall rank, not just points. Two moves can score the same and still have very different effects depending on ownership and risk, so the tool estimates rank impact alongside projected points. It also plans transfers with an exact optimiser, including hits, saved free transfers and chips.\n\nIt only reads FPL's public data. It never logs in or changes my team, so I still make every move myself on the official site or app. The latest work rebuilt the Transfers page around FPL's sell and buy flow, including recording transfers already made on FPL."
+}
