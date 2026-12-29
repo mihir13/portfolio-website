@@ -1,0 +1,7 @@
+{
+  "title": "FPL Dugout: building a rank-aware deadline assistant",
+  "date": "2026-12-04",
+  "summary": "I built FPL Dugout in early December, a self-hosted Fantasy Premier League assistant that projects points, plans transfers and chips, and estimates what each move could do to overall rank.",
+  "link": "https://github.com/mihir13/fpl-tool",
+  "body": "I wanted one place to check my squad before a deadline without jumping between FPL, price sites and my own notes. FPL Dugout runs on my own machine or home server, loads my squad, projects player points for the next several gameweeks, and brings injuries, transfers, captaincy, chips and price changes into one checklist.\n\nThe first build came together between 2 and 4 December. It started with the data ingest, squad view, recommender, chip planning, pitch view and transfer planner, then gained a rank layer with valuation, points distributions, risk modes, Monte Carlo rank simulation and a top-10k comparison. I also rebuilt the Transfers page around FPL's sell and buy flow, including recording transfers already made on FPL before its own data catches up.\n\nIt only reads FPL's public data. It never logs in or changes my team, so I still make every move myself on the official site or app."
+}
