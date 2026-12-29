@@ -1,0 +1,14 @@
+{
+  "title": "FPL Dugout",
+  "description": "A self-hosted Fantasy Premier League assistant that projects player points, plans transfers and chips, and estimates rank impact before each deadline. Built with Python, FastAPI and SQLite, it reads public FPL data and never changes your team for you.",
+  "image": "/uploads/fpl-dugout.svg",
+  "link": "https://github.com/mihir13/fpl-tool",
+  "tags": [
+    "Python",
+    "FastAPI",
+    "SQLite",
+    "Optimisation",
+    "Fantasy Premier League"
+  ],
+  "order": 1
+}
