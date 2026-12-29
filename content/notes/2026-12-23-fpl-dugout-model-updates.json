@@ -1,0 +1,7 @@
+{
+  "title": "FPL Dugout: model checks and news rebuilds",
+  "date": "2026-12-23",
+  "summary": "The later December update focused on trust in the numbers: model calibration checks, Free Hit consistency fixes and projection rebuilds when availability news changes.",
+  "link": "https://github.com/mihir13/fpl-tool",
+  "body": "This work was less visible than a new page, but it mattered more. I checked clean-sheet calibration, penalty-taker assumptions, Free Hit bench cover and whether betting odds improved the model. The odds blend did not help in backtesting, so its weight stayed at zero.\n\nI also fixed Free Hit consistency, pitch captain projections and lineup sorting. Those are the kinds of details that decide whether I trust the tool at a deadline or start second-guessing it.\n\nProjections now rebuild when availability flags change. That means injury and availability news can update the plan without waiting for a full manual refresh."
+}
